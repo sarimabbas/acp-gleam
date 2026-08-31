@@ -1,0 +1,12 @@
+name = "acp_gleam"
+version = "0.1.0"
+target = "erlang"
+description = "Generated Gleam types and JSON codecs for Agent Client Protocol"
+licences = ["Apache-2.0"]
+
+[dependencies]
+gleam_stdlib = ">= 1.0.0 and < 2.0.0"
+gleam_json = ">= 3.0.0 and < 4.0.0"
+
+[dev_dependencies]
+gleeunit = ">= 1.0.0 and < 2.0.0"

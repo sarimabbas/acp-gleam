@@ -1,0 +1,13 @@
+[package]
+name = "acp-gleam-codegen"
+version = "0.1.0"
+edition = "2024"
+description = "Generate Gleam types and JSON codecs for Agent Client Protocol"
+license = "Apache-2.0"
+repository = "https://github.com/sabbas/acp-gleam"
+
+[dependencies]
+anyhow = "1.0.104"
+clap = { version = "4.6.6", features = ["derive"] }
+heck = "0.5.0"
+serde_json = "1.0.151"
